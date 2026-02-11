@@ -20,8 +20,11 @@ body{
 }
 
 .calc{
-    width: 360px;
-    margin: auto;
+    width: 280px;
+    margin: 0 auto;
+    background: linear-gradient(167.27deg, #F7F8FB -5.94%, rgba(247, 248, 251, 0.19) 103.62%);
+backdrop-filter: blur(102px);
+border-radius: 50px;
     padding: 18px;
 }
 
